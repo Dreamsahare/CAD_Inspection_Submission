@@ -4,6 +4,8 @@ AI Developer Intern assignment submission. The prototype checks whether CAD-list
 
 ## Review the results
 
+[See the verified run and output screenshots](validation/README.md).
+
 Open [`examples/index.html`](examples/index.html) in a browser after extracting the ZIP. The five reports each contain an annotated CAD image, an annotated real image, a missing-parts-only view, and decisions in CSV and JSON. Open [`CAD_Inspection_Technical_Report.pdf`](CAD_Inspection_Technical_Report.pdf) for the design and validation details.
 
 ## Reproduce the supplied examples
