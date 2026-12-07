@@ -1,0 +1,33 @@
+﻿stencil_id,name,status,reason,cad_mask_pixels,evidence_type,boundary_support,texture_range,median_delta,highlight_delta
+1,Side cover 2,UNOBSERVABLE,No usable contiguous CAD footprint in this view,0,,,,,
+2,Side cover-1,PRESENT,Real edges support the projected structural boundary,543870,structure,0.744,13.0,-2.0,4.0
+3,Large_washer-2,UNOBSERVABLE,No usable contiguous CAD footprint in this view,0,,,,,
+4,Large_washer-3,UNOBSERVABLE,No usable contiguous CAD footprint in this view,40,,,,,
+5,Large_washer-4,UNOBSERVABLE,No usable contiguous CAD footprint in this view,37,,,,,
+6,Large_washer-5,UNOBSERVABLE,No usable contiguous CAD footprint in this view,0,,,,,
+7,Large_washer-1,UNOBSERVABLE,No usable contiguous CAD footprint in this view,58,,,,,
+8,Small_Washer_2,UNOBSERVABLE,No usable contiguous CAD footprint in this view,1513,,,,,
+9,Small_Washer_1,UNOBSERVABLE,No usable contiguous CAD footprint in this view,1000,,,,,
+10,Nuts_M10_5,UNOBSERVABLE,No usable contiguous CAD footprint in this view,0,,,,,
+11,Nuts_M10_4,UNOBSERVABLE,No usable contiguous CAD footprint in this view,24,,,,,
+12,Nuts_M10_3,UNOBSERVABLE,No usable contiguous CAD footprint in this view,0,,,,,
+13,Nuts_M10_2,UNOBSERVABLE,No usable contiguous CAD footprint in this view,0,,,,,
+14,Nuts_M10_1,UNOBSERVABLE,No usable contiguous CAD footprint in this view,60,,,,,
+15,Bolts_M10_5,PRESENT,Exposed profile has edge and intensity support,4292,silhouette,0.904,128.0,16.0,78.0
+16,Bolts_M10_4,UNOBSERVABLE,No usable contiguous CAD footprint in this view,1746,,,,,
+17,Bolts_M10_3,UNOBSERVABLE,No usable contiguous CAD footprint in this view,787,,,,,
+18,Bolts_M10_2,UNOBSERVABLE,No usable contiguous CAD footprint in this view,0,,,,,
+19,Bolts_M10_1,PRESENT,Exposed profile has edge and intensity support,4752,silhouette,0.88,118.0,90.0,110.0
+20,Nuts_M8_6,UNOBSERVABLE,No usable contiguous CAD footprint in this view,0,,,,,
+21,Nuts_M8_5,UNOBSERVABLE,No usable contiguous CAD footprint in this view,66,,,,,
+22,Nuts_M8_4,UNOBSERVABLE,No usable contiguous CAD footprint in this view,122,,,,,
+23,Nuts_M8_3,UNOBSERVABLE,No usable contiguous CAD footprint in this view,129,,,,,
+24,Nuts_M8_2,UNOBSERVABLE,No usable contiguous CAD footprint in this view,2267,,,,,
+25,Nuts_M8_1,UNOBSERVABLE,No usable contiguous CAD footprint in this view,30,,,,,
+26,Bolts_M8_6,UNOBSERVABLE,No usable contiguous CAD footprint in this view,0,,,,,
+27,Bolts_M8_5,UNOBSERVABLE,No usable contiguous CAD footprint in this view,0,,,,,
+28,Bolts_M8_4,PRESENT,Expected footprint contains raised-metal intensity variation,11937,fastener or small rigid component,1.0,35.0,6.0,33.0
+29,Bolts_M8_3,PRESENT,Expected footprint contains raised-metal intensity variation,11617,fastener or small rigid component,0.94,43.3,6.0,38.3
+30,Bolts_M8_2,ABSENT,Footprint resembles an empty hole or flat surface,12172,fastener or small rigid component,0.541,19.0,-9.0,5.0
+31,Bolts_M8_1,ABSENT,Footprint resembles an empty hole or flat surface,12333,fastener or small rigid component,0.535,25.5,-8.0,6.5
+32,Box,PRESENT,Real edges support the projected structural boundary,1683406,structure,0.882,25.0,-1.0,10.0
