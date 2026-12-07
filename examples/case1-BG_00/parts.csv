@@ -1,0 +1,33 @@
+﻿stencil_id,name,status,reason,cad_mask_pixels,evidence_type,boundary_support,texture_range,median_delta,highlight_delta
+1,side_cover,UNOBSERVABLE,No usable contiguous CAD footprint in this view,4333,,,,,
+2,box,PRESENT,Real edges support the projected structural boundary,2672169,structure,0.988,37.0,-70.0,-61.0
+3,slanted_plate,UNOBSERVABLE,No usable contiguous CAD footprint in this view,358,,,,,
+4,small_washer_2,UNOBSERVABLE,No usable contiguous CAD footprint in this view,700,,,,,
+5,small_washer_1,UNOBSERVABLE,No usable contiguous CAD footprint in this view,531,,,,,
+6,large_washer_5,PRESENT,Washer footprint has ring edge or contrast evidence,14443,washer,0.932,44.0,10.0,31.0
+7,large_washer_4,PRESENT,Washer footprint has ring edge or contrast evidence,25535,washer,0.91,63.0,15.0,44.0
+8,large_washer_3,PRESENT,Washer footprint has ring edge or contrast evidence,12775,washer,0.972,62.2,-3.5,30.1
+9,large_washer_2,PRESENT,Washer footprint has ring edge or contrast evidence,17200,washer,1.0,49.0,7.0,42.0
+10,large_washer_1,PRESENT,Washer footprint has ring edge or contrast evidence,23418,washer,0.953,48.0,3.0,34.0
+11,M10_nuts_5,UNOBSERVABLE,No usable contiguous CAD footprint in this view,291,,,,,
+12,M10_nuts_4,UNOBSERVABLE,No usable contiguous CAD footprint in this view,211,,,,,
+13,M10_nuts_3,UNOBSERVABLE,No usable contiguous CAD footprint in this view,199,,,,,
+14,M10_nuts_2,UNOBSERVABLE,No usable contiguous CAD footprint in this view,72,,,,,
+15,M10_nuts_1,UNOBSERVABLE,No usable contiguous CAD footprint in this view,105,,,,,
+16,M8_nuts_3,PRESENT,Exposed profile has edge and intensity support,6916,silhouette,0.989,75.0,-4.0,68.0
+17,M8_nuts_6,UNOBSERVABLE,No usable contiguous CAD footprint in this view,267,,,,,
+18,M8_nuts_5,UNOBSERVABLE,No usable contiguous CAD footprint in this view,114,,,,,
+19,M8_nuts_4,UNOBSERVABLE,No usable contiguous CAD footprint in this view,84,,,,,
+20,M8_nuts_1,UNOBSERVABLE,No usable contiguous CAD footprint in this view,394,,,,,
+21,M8_nuts_2,UNOBSERVABLE,No usable contiguous CAD footprint in this view,109,,,,,
+22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,Expected footprint contains raised-metal intensity variation,20258,fastener or small rigid component,0.994,67.8,11.0,36.8
+23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,Expected footprint contains raised-metal intensity variation,24811,fastener or small rigid component,1.0,59.0,25.0,45.0
+24,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,Expected footprint contains raised-metal intensity variation,30763,fastener or small rigid component,0.925,61.6,28.0,48.0
+25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,Expected footprint contains raised-metal intensity variation,31493,fastener or small rigid component,0.832,35.0,16.0,37.0
+26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,Expected footprint contains raised-metal intensity variation,20102,fastener or small rigid component,0.954,48.0,20.0,39.0
+27,hex nut style 1 gradeab_iso-7_BRep_1.003,REVIEW,Narrow silhouette overlaps background texture,3107,silhouette,1.0,46.1,126.0,141.0
+28,hex nut style 1 gradeab_iso-7_BRep_1.004,UNOBSERVABLE,No usable contiguous CAD footprint in this view,18,,,,,
+29,hex nut style 1 gradeab_iso-7_BRep_1.001,UNOBSERVABLE,No usable contiguous CAD footprint in this view,0,,,,,
+30,hex nut style 1 gradeab_iso-7_BRep_1.002,UNOBSERVABLE,No usable contiguous CAD footprint in this view,0,,,,,
+31,hex nut style 1 gradeab_iso-7_BRep_1.027,UNOBSERVABLE,No usable contiguous CAD footprint in this view,0,,,,,
+32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,Exposed profile has edge and intensity support,5565,silhouette,0.865,75.0,18.0,79.0

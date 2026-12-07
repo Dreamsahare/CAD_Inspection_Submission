@@ -1,0 +1,495 @@
+{
+  "inputs": {
+    "real": "BG_00.png",
+    "cad": "FG_00.png",
+    "stencil": "Mask_00_00.bmp",
+    "mapping": "0000.json"
+  },
+  "mask_channel": "red",
+  "analysis_real_width_height": [
+    1000,
+    750
+  ],
+  "registration": {
+    "method": "prealigned view",
+    "max_structural_boundary_support": 0.997,
+    "accepted": true,
+    "cad_to_real_analysis_px": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "summary": {
+    "PRESENT": 13,
+    "ABSENT": 0,
+    "REVIEW": 1,
+    "UNOBSERVABLE": 18
+  },
+  "parts": [
+    {
+      "stencil_id": 1,
+      "name": "side_cover",
+      "cad_mask_pixels": 4333,
+      "real_bbox_analysis_px": null,
+      "status": "UNOBSERVABLE",
+      "reason": "No usable contiguous CAD footprint in this view"
+    },
+    {
+      "stencil_id": 2,
+      "name": "box",
+      "cad_mask_pixels": 2672169,
+      "real_bbox_analysis_px": [
+        312,
+        48,
+        451,
+        478
+      ],
+      "status": "PRESENT",
+      "reason": "Real edges support the projected structural boundary",
+      "evidence_type": "structure",
+      "evidence": {
+        "boundary_support": 0.988,
+        "texture_range": 37.0,
+        "median_delta": -70.0,
+        "highlight_delta": -61.0,
+        "background_fraction": 0.927,
+        "footprint_short_side_px": 451
+      }
+    },
+    {
+      "stencil_id": 3,
+      "name": "slanted_plate",
+      "cad_mask_pixels": 358,
+      "real_bbox_analysis_px": null,
+      "status": "UNOBSERVABLE",
+      "reason": "No usable contiguous CAD footprint in this view"
+    },
+    {
+      "stencil_id": 4,
+      "name": "small_washer_2",
+      "cad_mask_pixels": 700,
+      "real_bbox_analysis_px": null,
+      "status": "UNOBSERVABLE",
+      "reason": "No usable contiguous CAD footprint in this view"
+    },
+    {
+      "stencil_id": 5,
+      "name": "small_washer_1",
+      "cad_mask_pixels": 531,
+      "real_bbox_analysis_px": null,
+      "status": "UNOBSERVABLE",
+      "reason": "No usable contiguous CAD footprint in this view"
+    },
+    {
+      "stencil_id": 6,
+      "name": "large_washer_5",
+      "cad_mask_pixels": 14443,
+      "real_bbox_analysis_px": [
+        377,
+        471,
+        58,
+        39
+      ],
+      "status": "PRESENT",
+      "reason": "Washer footprint has ring edge or contrast evidence",
+      "evidence_type": "washer",
+      "evidence": {
+        "boundary_support": 0.932,
+        "texture_range": 44.0,
+        "median_delta": 10.0,
+        "highlight_delta": 31.0,
+        "background_fraction": 0.0,
+        "footprint_short_side_px": 39
+      }
+    },
+    {
+      "stencil_id": 7,
+      "name": "large_washer_4",
+      "cad_mask_pixels": 25535,
+      "real_bbox_analysis_px": [
+        349,
+        228,
+        70,
+        64
+      ],
+      "status": "PRESENT",
+      "reason": "Washer footprint has ring edge or contrast evidence",
+      "evidence_type": "washer",
+      "evidence": {
+        "boundary_support": 0.91,
+        "texture_range": 63.0,
+        "median_delta": 15.0,
+        "highlight_delta": 44.0,
+        "background_fraction": 0.0,
+        "footprint_short_side_px": 64
+      }
+    },
+    {
+      "stencil_id": 8,
+      "name": "large_washer_3",
+      "cad_mask_pixels": 12775,
+      "real_bbox_analysis_px": [
+        634,
+        460,
+        56,
+        42
+      ],
+      "status": "PRESENT",
+      "reason": "Washer footprint has ring edge or contrast evidence",
+      "evidence_type": "washer",
+      "evidence": {
+        "boundary_support": 0.972,
+        "texture_range": 62.2,
+        "median_delta": -3.5,
+        "highlight_delta": 30.1,
+        "background_fraction": 0.0,
+        "footprint_short_side_px": 42
+      }
+    },
+    {
+      "stencil_id": 9,
+      "name": "large_washer_2",
+      "cad_mask_pixels": 17200,
+      "real_bbox_analysis_px": [
+        506,
+        356,
+        63,
+        51
+      ],
+      "status": "PRESENT",
+      "reason": "Washer footprint has ring edge or contrast evidence",
+      "evidence_type": "washer",
+      "evidence": {
+        "boundary_support": 1.0,
+        "texture_range": 49.0,
+        "median_delta": 7.0,
+        "highlight_delta": 42.0,
+        "background_fraction": 0.0,
+        "footprint_short_side_px": 51
+      }
+    },
+    {
+      "stencil_id": 10,
+      "name": "large_washer_1",
+      "cad_mask_pixels": 23418,
+      "real_bbox_analysis_px": [
+        660,
+        219,
+        68,
+        63
+      ],
+      "status": "PRESENT",
+      "reason": "Washer footprint has ring edge or contrast evidence",
+      "evidence_type": "washer",
+      "evidence": {
+        "boundary_support": 0.953,
+        "texture_range": 48.0,
+        "median_delta": 3.0,
+        "highlight_delta": 34.0,
+        "background_fraction": 0.0,
+        "footprint_short_side_px": 63
+      }
+    },
+    {
+      "stencil_id": 11,
+      "name": "M10_nuts_5",
+      "cad_mask_pixels": 291,
+      "real_bbox_analysis_px": null,
+      "status": "UNOBSERVABLE",
+      "reason": "No usable contiguous CAD footprint in this view"
+    },
+    {
+      "stencil_id": 12,
+      "name": "M10_nuts_4",
+      "cad_mask_pixels": 211,
+      "real_bbox_analysis_px": null,
+      "status": "UNOBSERVABLE",
+      "reason": "No usable contiguous CAD footprint in this view"
+    },
+    {
+      "stencil_id": 13,
+      "name": "M10_nuts_3",
+      "cad_mask_pixels": 199,
+      "real_bbox_analysis_px": null,
+      "status": "UNOBSERVABLE",
+      "reason": "No usable contiguous CAD footprint in this view"
+    },
+    {
+      "stencil_id": 14,
+      "name": "M10_nuts_2",
+      "cad_mask_pixels": 72,
+      "real_bbox_analysis_px": null,
+      "status": "UNOBSERVABLE",
+      "reason": "No usable contiguous CAD footprint in this view"
+    },
+    {
+      "stencil_id": 15,
+      "name": "M10_nuts_1",
+      "cad_mask_pixels": 105,
+      "real_bbox_analysis_px": null,
+      "status": "UNOBSERVABLE",
+      "reason": "No usable contiguous CAD footprint in this view"
+    },
+    {
+      "stencil_id": 16,
+      "name": "M8_nuts_3",
+      "cad_mask_pixels": 6916,
+      "real_bbox_analysis_px": [
+        639,
+        158,
+        18,
+        27
+      ],
+      "status": "PRESENT",
+      "reason": "Exposed profile has edge and intensity support",
+      "evidence_type": "silhouette",
+      "evidence": {
+        "boundary_support": 0.989,
+        "texture_range": 75.0,
+        "median_delta": -4.0,
+        "highlight_delta": 68.0,
+        "background_fraction": 0.0,
+        "footprint_short_side_px": 18
+      }
+    },
+    {
+      "stencil_id": 17,
+      "name": "M8_nuts_6",
+      "cad_mask_pixels": 267,
+      "real_bbox_analysis_px": null,
+      "status": "UNOBSERVABLE",
+      "reason": "No usable contiguous CAD footprint in this view"
+    },
+    {
+      "stencil_id": 18,
+      "name": "M8_nuts_5",
+      "cad_mask_pixels": 114,
+      "real_bbox_analysis_px": null,
+      "status": "UNOBSERVABLE",
+      "reason": "No usable contiguous CAD footprint in this view"
+    },
+    {
+      "stencil_id": 19,
+      "name": "M8_nuts_4",
+      "cad_mask_pixels": 84,
+      "real_bbox_analysis_px": null,
+      "status": "UNOBSERVABLE",
+      "reason": "No usable contiguous CAD footprint in this view"
+    },
+    {
+      "stencil_id": 20,
+      "name": "M8_nuts_1",
+      "cad_mask_pixels": 394,
+      "real_bbox_analysis_px": null,
+      "status": "UNOBSERVABLE",
+      "reason": "No usable contiguous CAD footprint in this view"
+    },
+    {
+      "stencil_id": 21,
+      "name": "M8_nuts_2",
+      "cad_mask_pixels": 109,
+      "real_bbox_analysis_px": null,
+      "status": "UNOBSERVABLE",
+      "reason": "No usable contiguous CAD footprint in this view"
+    },
+    {
+      "stencil_id": 22,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+      "cad_mask_pixels": 20258,
+      "real_bbox_analysis_px": [
+        643,
+        468,
+        43,
+        39
+      ],
+      "status": "PRESENT",
+      "reason": "Expected footprint contains raised-metal intensity variation",
+      "evidence_type": "fastener or small rigid component",
+      "evidence": {
+        "boundary_support": 0.994,
+        "texture_range": 67.8,
+        "median_delta": 11.0,
+        "highlight_delta": 36.8,
+        "background_fraction": 0.048,
+        "footprint_short_side_px": 39
+      }
+    },
+    {
+      "stencil_id": 23,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+      "cad_mask_pixels": 24811,
+      "real_bbox_analysis_px": [
+        516,
+        365,
+        45,
+        45
+      ],
+      "status": "PRESENT",
+      "reason": "Expected footprint contains raised-metal intensity variation",
+      "evidence_type": "fastener or small rigid component",
+      "evidence": {
+        "boundary_support": 1.0,
+        "texture_range": 59.0,
+        "median_delta": 25.0,
+        "highlight_delta": 45.0,
+        "background_fraction": 0.0,
+        "footprint_short_side_px": 45
+      }
+    },
+    {
+      "stencil_id": 24,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+      "cad_mask_pixels": 30763,
+      "real_bbox_analysis_px": [
+        670,
+        231,
+        54,
+        48
+      ],
+      "status": "PRESENT",
+      "reason": "Expected footprint contains raised-metal intensity variation",
+      "evidence_type": "fastener or small rigid component",
+      "evidence": {
+        "boundary_support": 0.925,
+        "texture_range": 61.6,
+        "median_delta": 28.0,
+        "highlight_delta": 48.0,
+        "background_fraction": 0.0,
+        "footprint_short_side_px": 48
+      }
+    },
+    {
+      "stencil_id": 25,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+      "cad_mask_pixels": 31493,
+      "real_bbox_analysis_px": [
+        360,
+        239,
+        47,
+        53
+      ],
+      "status": "PRESENT",
+      "reason": "Expected footprint contains raised-metal intensity variation",
+      "evidence_type": "fastener or small rigid component",
+      "evidence": {
+        "boundary_support": 0.832,
+        "texture_range": 35.0,
+        "median_delta": 16.0,
+        "highlight_delta": 37.0,
+        "background_fraction": 0.0,
+        "footprint_short_side_px": 47
+      }
+    },
+    {
+      "stencil_id": 26,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+      "cad_mask_pixels": 20102,
+      "real_bbox_analysis_px": [
+        386,
+        480,
+        39,
+        39
+      ],
+      "status": "PRESENT",
+      "reason": "Expected footprint contains raised-metal intensity variation",
+      "evidence_type": "fastener or small rigid component",
+      "evidence": {
+        "boundary_support": 0.954,
+        "texture_range": 48.0,
+        "median_delta": 20.0,
+        "highlight_delta": 39.0,
+        "background_fraction": 0.049,
+        "footprint_short_side_px": 39
+      }
+    },
+    {
+      "stencil_id": 27,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+      "cad_mask_pixels": 3107,
+      "real_bbox_analysis_px": [
+        309,
+        221,
+        9,
+        32
+      ],
+      "status": "REVIEW",
+      "reason": "Narrow silhouette overlaps background texture",
+      "evidence_type": "silhouette",
+      "evidence": {
+        "boundary_support": 1.0,
+        "texture_range": 46.1,
+        "median_delta": 126.0,
+        "highlight_delta": 141.0,
+        "background_fraction": 0.536,
+        "footprint_short_side_px": 9
+      }
+    },
+    {
+      "stencil_id": 28,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+      "cad_mask_pixels": 18,
+      "real_bbox_analysis_px": null,
+      "status": "UNOBSERVABLE",
+      "reason": "No usable contiguous CAD footprint in this view"
+    },
+    {
+      "stencil_id": 29,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+      "cad_mask_pixels": 0,
+      "real_bbox_analysis_px": null,
+      "status": "UNOBSERVABLE",
+      "reason": "No usable contiguous CAD footprint in this view"
+    },
+    {
+      "stencil_id": 30,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+      "cad_mask_pixels": 0,
+      "real_bbox_analysis_px": null,
+      "status": "UNOBSERVABLE",
+      "reason": "No usable contiguous CAD footprint in this view"
+    },
+    {
+      "stencil_id": 31,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+      "cad_mask_pixels": 0,
+      "real_bbox_analysis_px": null,
+      "status": "UNOBSERVABLE",
+      "reason": "No usable contiguous CAD footprint in this view"
+    },
+    {
+      "stencil_id": 32,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+      "cad_mask_pixels": 5565,
+      "real_bbox_analysis_px": [
+        619,
+        164,
+        24,
+        16
+      ],
+      "status": "PRESENT",
+      "reason": "Exposed profile has edge and intensity support",
+      "evidence_type": "silhouette",
+      "evidence": {
+        "boundary_support": 0.865,
+        "texture_range": 75.0,
+        "median_delta": 18.0,
+        "highlight_delta": 79.0,
+        "background_fraction": 0.0,
+        "footprint_short_side_px": 16
+      }
+    }
+  ]
+}
